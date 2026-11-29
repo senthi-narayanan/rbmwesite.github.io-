@@ -44,7 +44,7 @@ url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fi
 .feature i{font-size:1.8rem;color:#6f6654;margin-bottom:15px}
 .feature h6{font-size:.75rem;letter-spacing:1px;text-transform:uppercase;color:#6f5524}
 .feature p{font-size:.72rem;color:#77736b;margin:0;line-height:1.6} 
-.service-card{background:#fff;padding:34px 28px;border:1px solid #ded8ca;min-height:260px;transition:.35s;position:relative}
+.service-card{background:#ebe9d9;padding:34px 28px;border:1px solid #ded8ca;min-height:260px;transition:.35s;position:relative}
 .service-card:before{content:"";position:absolute;inset:8px;border:1px solid transparent;transition:.35s;pointer-events:none}
 .service-card:hover{transform:translateY(-7px);box-shadow:0 18px 40px rgba(0,0,0,.09)}
 .service-card:hover:before{border-color:var(--line)}
