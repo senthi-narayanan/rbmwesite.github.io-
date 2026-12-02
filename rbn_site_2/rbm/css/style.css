@@ -2,13 +2,14 @@
 html{scroll-behavior:smooth}
 body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);font-weight:300;line-height:1.75}
 h1,h2,h3,h4,.serif{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:.02em}
-h2{font-size:clamp(2rem,4vw,3rem)}
+h2{font-size:clamp(2rem,4vw,3rem); font-family:  'bootstrap-icons';    text-transform: uppercase;
+}
 a{color:inherit;text-decoration:none;transition:.3s}
 img{max-width:100%}
 .gold-line{height:8px;background:var(--goldline);background-size:200% 100%;animation:shine 6s linear infinite}
 @keyframes shine{to{background-position:-200% 0}}
 .text-gold{color:var(--gold)!important}
-.eyebrow{    color: #fff;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase}
+.eyebrow{    color: #484848;letter-spacing:.2em;font-size:.8rem;text-transform:uppercase}
 .sec{padding:96px 0}
 .sec-dark{background:var(--mauve);color:#f4efe8}
 .sec-taupe{background:var(--taupe)}
@@ -125,3 +126,7 @@ footer li a:hover{color:var(--gold);padding-left:6px}
 .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+.navbar-expand-lg .navbar-nav .nav-link {
+              padding: 0 15px; 
+    }
