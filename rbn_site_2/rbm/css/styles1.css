@@ -57,16 +57,16 @@
     opacity: 0.76;
     transform: scale(1);
     -webkit-mask-image: linear-gradient(to left, transparent 50%, black 70%);
-    mask-image: linear-gradient(to left, transparent 50%, black 70%);
+    mask-image: linear-gradient(to left, transparent 20%, black 70%);
 }
 
-:focus-visible {
+/* :focus-visible {
     outline: 2px solid var(--gold);
     outline-offset: 3px;
-}
+} */
   .right.is-active { opacity: .76; transform: scale(1); 
 	  -webkit-mask-image: linear-gradient(to right, transparent 50%, black 70%);
-  mask-image: linear-gradient(to right, transparent 50%, black 70%);
+  mask-image: linear-gradient(to right, transparent 20%, black 70%);
   } 
 :root {
     --gold: #b8893a;
